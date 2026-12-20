@@ -14,7 +14,7 @@ Lightweight, privacy-first infrastructure monitoring for self-hosters. Combines 
 Local, read-only monitoring of AI subscription usage and rate limits. Initially focused on OpenAI, with planned support for additional providers and Stream Deck integration.
 
 [![release](https://img.shields.io/github/v/release/fbnk/ai-usage-sentinel?include_prereleases)](https://github.com/fbnk/ai-usage-sentinel/releases) [![CI](https://img.shields.io/github/actions/workflow/status/fbnk/ai-usage-sentinel/ci.yml?branch=main&label=CI)](https://github.com/fbnk/ai-usage-sentinel/actions/workflows/ci.yml)<br>
-**Stack:** Python | Codex App Server | Linux · macOS
+**Stack:** Python | Codex App Server | Linux | macOS
 
 ## Experiments
 
