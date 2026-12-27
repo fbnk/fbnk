@@ -20,6 +20,7 @@ Local, read-only monitoring of AI subscription usage and rate limits. Initially 
 
 NASA Astronomy Picture of the Day on your iOS Home Screen, with high-resolution imagery, automatic refresh, and persistent offline caching. Supports small, medium, and large widgets without an API key or additional backend.
 
+[![release](https://img.shields.io/github/v/release/fbnk/nasa-apod-widget?include_prereleases)](https://github.com/fbnk/nasa-apod-widget/releases)<br>
 **Stack:** JavaScript | Scriptable | iOS
 
 ## Experiments
