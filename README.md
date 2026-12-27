@@ -16,6 +16,12 @@ Local, read-only monitoring of AI subscription usage and rate limits. Initially 
 [![release](https://img.shields.io/github/v/release/fbnk/ai-usage-sentinel?include_prereleases)](https://github.com/fbnk/ai-usage-sentinel/releases) [![CI](https://img.shields.io/github/actions/workflow/status/fbnk/ai-usage-sentinel/ci.yml?branch=main&label=CI)](https://github.com/fbnk/ai-usage-sentinel/actions/workflows/ci.yml)<br>
 **Stack:** Python | Codex App Server | Linux | macOS
 
+### [NASA APOD Widget](https://github.com/fbnk/nasa-apod-widget)
+
+NASA Astronomy Picture of the Day on your iOS Home Screen, with high-resolution imagery, automatic refresh, and persistent offline caching. Supports small, medium, and large widgets without an API key or additional backend.
+
+**Stack:** JavaScript | Scriptable | iOS
+
 ## Experiments
 
 AI-powered book discovery and recommendation systems combining language models with external catalogue verification.
